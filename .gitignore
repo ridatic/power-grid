@@ -104,7 +104,7 @@ ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# ---- Claude Code (local) ----
+# ---- Reglages locaux des outils ----
 .claude/settings.local.json
 
 # ---- Ressources locales (emplacements des comptes et des secrets) ----
